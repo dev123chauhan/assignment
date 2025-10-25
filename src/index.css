@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --color-primary: #171717;
+  --color-secondary: #434950;
+  --color-text: #ffffff;
+  --gradient-bg: linear-gradient(180deg, #191b1f 0%, #373e44 100%);
+  --card-color: linear-gradient(180deg, #363c43 100%, #000000 0%);
+  --button-bg-color: #28292f;
+  --text-color: #969696;
+  --button-text-color: #FFFFFF;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.primaryColor {
+  background-color: var(--color-primary) !important;
+}
+.secondaryColor {
+  background-color: var(--color-secondary) !important;
+}
+.gradientBg {
+  background: var(--gradient-bg) !important;
+}
+.cardColor {
+  background: var(--card-color);
+}
+.buttonColor {
+  background-color: var(--button-bg-color) !important;
+}
+.gallery-slider-container :global(.slick-slide) {
+  padding: 0 8px;
+}
+.gallery-slider-container :global(.slick-list) {
+  margin: 0 -8px;
+}
+.textColor{
+  color: var(--text-color) !important;
+}
+.buttonTextColor{
+  color: var(--button-text-color) !important;
+}
